@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swipe - Roccar Concesionarias y Agencias de Autos</title>
+  <meta name="description" content="Soluciones químicas profesionales de Swipe personalizadas para las 5 áreas críticas de la concesionaria Roccar: Taller de Servicio, Piso de Ventas, Área de Lavado, Sanitarios y Oficinas.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/components.css">
+  
+  <!-- Favicon placeholder or custom crest -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%2307070a%22 stroke=%22%2300f2fe%22 stroke-width=%226%22/><path d=%22M50 25 L65 55 L35 55 Z%22 fill=%22%2305e6b4%22/></svg>">
+</head>
+<body>
+
+  <!-- Fondo animado sutil -->
+  <div class="background-grid"></div>
+
+  <!-- Contenedor General SPA -->
+  <div class="spa-wrapper">
+
+    <!-- Encabezado General (Se oculta al expandir columna) -->
+    <header class="main-header" id="main-header">
+      <div class="brand-container" id="go-home">
+        <img src="images/brand_logo.png" alt="Swipe" style="height: 32px; width: auto; object-fit: contain;">
+      </div>
+
+      <!-- Badge de Identidad del Club -->
+      <div class="club-lomas-badge">
+        <img src="images/Roccar logo.png" alt="Roccar" style="height: 48px; width: auto; object-fit: contain;">
+      </div>
+    </header>
+
+    <!-- Layout Acordeón de 5 Columnas -->
+    <main class="columns-container" id="columns-container">
+
+      <!-- Overlay estático de triggers para evitar parpadeos en hover de pestañas -->
+      <div class="tabs-trigger-overlay">
+        <div class="tab-trigger" data-area="alberca"></div>
+        <div class="tab-trigger" data-area="spa"></div>
+        <div class="tab-trigger" data-area="gimnasio"></div>
+        <div class="tab-trigger" data-area="gastronomia"></div>
+        <div class="tab-trigger" data-area="mantenimiento"></div>
+        <div class="tab-trigger" data-area="ahorro"></div>
+        <div class="tab-trigger" data-area="demo"></div>
+      </div>
+
+      <!-- COLUMNA 1: TALLER DE SERVICIO Y MANTENIMIENTO -->
+      <section class="area-column col-alberca" data-area="alberca" id="col-alberca" style="--col-index: 0;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-alberca)">
+          <span class="tab-number">01</span>
+          <span class="tab-title">Taller de Servicio</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">01</span>
+          <h2 class="column-vertical-title">Taller de Servicio y Mantenimiento</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-alberca">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-alberca)">Taller y Mantenimiento</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Taller de Servicio y Mantenimiento</h2>
+            </div>
+            <button class="close-section-btn" id="close-alberca">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Columna Izquierda: Selector de Productos (info-panel) -->
+            <div class="info-panel">
+              <div class="info-title-group">
+                <span class="info-area-badge" style="color: var(--color-alberca)">Mantenimiento Mecánico</span>
+                <h3 class="info-title" style="font-size: 2.3rem; color: #fff; font-family: var(--font-title); font-weight: 800; margin-top: 0.5rem; margin-bottom: 0.5rem;">Taller de Servicio</h3>
+                <p class="info-slogan" style="border-left: 2px solid var(--color-alberca); padding-left: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-glass-text); text-align: justify; margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                  Limpieza pesada de motores, desengrase dieléctrico de precisión y remoción de óxido para la operatividad y estética de componentes mecánicos.
+                </p>
+              </div>
+
+              <!-- Selector de Contenedores de Producto (Taller) -->
+              <div class="alberca-products-selector" id="alberca-products-selector">
+
+                <!-- Producto 1: Swipe -->
+                <div class="alberca-product-tab active" data-product-id="swipe_taller">
+                  <div class="product-tab-img-container">
+                    <img src="images/swipe_concentrado.png" alt="Swipe">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Limpiador Multiusos</span>
+                    <h4 class="product-tab-name">Swipe</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 2: Motor Foam -->
+                <div class="alberca-product-tab" data-product-id="motor_foam">
+                  <div class="product-tab-img-container">
+                    <img src="images/Motor Foam.png" alt="Motor Foam">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Desengrasante Motores</span>
+                    <h4 class="product-tab-name">Motor Foam</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 3: Shock -->
+                <div class="alberca-product-tab" data-product-id="shock">
+                  <div class="product-tab-img-container">
+                    <img src="images/Shock.png" alt="Shock">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Solvente Dieléctrico</span>
+                    <h4 class="product-tab-name">Shock</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 4: Rust Off -->
+                <div class="alberca-product-tab" data-product-id="rust_off">
+                  <div class="product-tab-img-container">
+                    <img src="images/rust_off.png" alt="Rust Off">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Desincrustante Ácido</span>
+                    <h4 class="product-tab-name">Rust Off</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 5: Biodegreaser -->
+                <div class="alberca-product-tab" data-product-id="biodegreaser">
+                  <div class="product-tab-img-container">
+                    <img src="images/biodegreaser.png" alt="Biodegreaser">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Desengrasante Ecológico</span>
+                    <h4 class="product-tab-name">Biodegreaser</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+              </div>
+
+              <!-- Elementos de control ocultos -->
+              <div style="display: none;">
+                <div id="calc-container-alberca"></div>
+                <div id="catalog-grid-alberca"></div>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica Dinámica (catalog-panel) -->
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title" style="color: var(--color-alberca); font-family: var(--font-title); font-weight: 700; font-size: 1.4rem;">Información del Producto</h3>
+                <span class="catalog-subtitle" style="font-size: 0.85rem; color: var(--color-text-muted);">Fichas de Bioseguridad</span>
+              </div>
+
+              <div class="alberca-dynamic-display">
+                <!-- Columna de Spotlight (Imagen del Producto) -->
+                <div class="alberca-spotlight-column">
+                  <div class="alberca-spotlight-card" id="alberca-spotlight-card">
+                    <div class="alberca-spotlight-glow" style="background: var(--color-alberca-glow);"></div>
+                    <img id="alberca-spotlight-img" src="images/swipol.png" onerror="this.onerror=null; this.src='images/swipe_concentrado.png';" alt="Swipol">
+                    <div id="alberca-spotlight-svg-container" style="display: none; z-index: 2;"></div>
+                  </div>
+                </div>
+
+                <!-- Columna de Características Técnicas -->
+                <div class="alberca-features-column" id="alberca-features-column">
+                  <!-- Se inyecta dinámicamente -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- COLUMNA 2: PISO DE VENTAS Y SHOWROOM -->
+      <section class="area-column col-spa" data-area="spa" id="col-spa" style="--col-index: 1;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-spa)">
+          <span class="tab-number">02</span>
+          <span class="tab-title">Piso de Ventas</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">02</span>
+          <h2 class="column-vertical-title">Piso de Ventas y Showroom</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-spa">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-spa)">Showroom</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Piso de Ventas y Showroom</h2>
+            </div>
+            <button class="close-section-btn" id="close-spa">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Columna Izquierda: Selector de Productos (info-panel) -->
+            <div class="info-panel">
+              <div class="info-title-group">
+                <span class="info-area-badge" style="color: var(--color-spa)">Área de Exhibición</span>
+                <h3 class="info-title" style="font-size: 2.3rem; color: #fff; font-family: var(--font-title); font-weight: 800; margin-top: 0.5rem; margin-bottom: 0.5rem;">Piso de Ventas</h3>
+                <p class="info-slogan" style="border-left: 2px solid var(--color-spa); padding-left: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-glass-text); text-align: justify; margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                  Brillo de exhibición en pisos, desinfección de puntos de alto contacto en vehículos y aromatización premium para la mejor experiencia del cliente.
+                </p>
+              </div>
+
+              <!-- Selector de Contenedores de Producto -->
+              <div class="spa-products-selector" id="spa-products-selector">
+                
+                <!-- Producto 1: Magic -->
+                <div class="spa-product-tab active" data-product-id="magic_showroom">
+                  <div class="product-tab-img-container">
+                    <img src="images/Magic.png" alt="Magic">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Limpiador Aromatizante</span>
+                    <h4 class="product-tab-name">Magic</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 2: Sure Thing -->
+                <div class="spa-product-tab" data-product-id="sure_thing_showroom">
+                  <div class="product-tab-img-container">
+                    <img src="images/sure_thing.png" alt="Sure Thing">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Neutralizador de Olores</span>
+                    <h4 class="product-tab-name">Sure Thing</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 3: Swipol -->
+                <div class="spa-product-tab" data-product-id="swipol_showroom">
+                  <div class="product-tab-img-container">
+                    <img src="images/swipol.png" alt="Swipol">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Desinfectante de Superficies</span>
+                    <h4 class="product-tab-name">Swipol</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 4: Swipe -->
+                <div class="spa-product-tab" data-product-id="swipe_showroom">
+                  <div class="product-tab-img-container">
+                    <img src="images/swipe_concentrado.png" alt="Swipe">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Limpiador de Cristales</span>
+                    <h4 class="product-tab-name">Swipe</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+              </div>
+
+              <!-- Elementos ocultos para preservar compatibilidad con scripts dinámicos -->
+              <div style="display: none;">
+                <div id="calc-container-spa"></div>
+                <div id="catalog-grid-spa"></div>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica Dinámica (catalog-panel) -->
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title" style="color: var(--color-spa); font-family: var(--font-title); font-weight: 700; font-size: 1.4rem;">Información del Producto</h3>
+                <span class="catalog-subtitle" style="font-size: 0.85rem; color: var(--color-text-muted);">Especificaciones Técnicas</span>
+              </div>
+
+              <div class="spa-dynamic-display">
+                <!-- Columna de Spotlight (Imagen del Producto y Botón Agregar) -->
+                <div class="spa-spotlight-column">
+                  <div class="spa-spotlight-card" id="spa-spotlight-card">
+                    <div class="spa-spotlight-glow"></div>
+                    <img id="spa-spotlight-img" src="images/HLDH.png" onerror="this.onerror=null; this.src='images/swipe_concentrado.png';" alt="HLDH">
+                    <!-- Contenedor para SVGs cuando el producto no tiene imagen dedicada -->
+                    <div id="spa-spotlight-svg-container" style="display: none; z-index: 2;"></div>
+                  </div>
+
+                </div>
+
+                <!-- Columna de Características Técnicas -->
+                <div class="spa-features-column" id="spa-features-column">
+                  <!-- Se inyecta dinámicamente -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA 3: ÁREA DE LAVADO Y ESTÉTICA AUTOMOTRIZ -->
+      <section class="area-column col-gimnasio" data-area="gimnasio" id="col-gimnasio" style="--col-index: 2;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-gimnasio)">
+          <span class="tab-number">03</span>
+          <span class="tab-title">Estética Automotriz</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">03</span>
+          <h2 class="column-vertical-title">Área de Lavado y Estética Automotriz</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-gimnasio">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-gimnasio)">Lavado y Detallado</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Área de Lavado y Estética Automotriz</h2>
+            </div>
+            <button class="close-section-btn" id="close-gimnasio">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Columna Izquierda: Selector de Productos (info-panel) -->
+            <div class="info-panel">
+              <div class="info-title-group">
+                <span class="info-area-badge" style="color: var(--color-gimnasio)">Estética Vehicular</span>
+                <h3 class="info-title" style="font-size: 2.3rem; color: #fff; font-family: var(--font-title); font-weight: 800; margin-top: 0.5rem; margin-bottom: 0.5rem;">Estética Automotriz</h3>
+                <p class="info-slogan" style="border-left: 2px solid var(--color-gimnasio); padding-left: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-glass-text); text-align: justify; margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                  Limpieza y protección de pintura carrocería, abrillantado fino de interiores de vinilo, piel y plásticos, y reacondicionado de aluminio y cromo.
+                </p>
+              </div>
+
+              <!-- Selector de Contenedores de Producto -->
+              <div class="gym-products-selector" id="gym-products-selector">
+                
+                <!-- Producto 1: Somthin Else -->
+                <div class="gym-product-tab active" data-product-id="somthin_else">
+                  <div class="product-tab-img-container">
+                    <img src="images/Somthin Else.png" alt="Somthin Else">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Shampoo de Carrocería</span>
+                    <h4 class="product-tab-name">Somthin Else</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 2: Car Shine -->
+                <div class="gym-product-tab" data-product-id="car_shine">
+                  <div class="product-tab-img-container">
+                    <img src="images/Car Shine.png" alt="Car Shine">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Protector de Superficies</span>
+                    <h4 class="product-tab-name">Car Shine</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 3: Alubrite -->
+                <div class="gym-product-tab" data-product-id="alubrite">
+                  <div class="product-tab-img-container">
+                    <img src="images/alubrite.png" alt="Alubrite">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Limpiador de Aluminio</span>
+                    <h4 class="product-tab-name">Alubrite</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 4: Steelbrite -->
+                <div class="gym-product-tab" data-product-id="steelbrite">
+                  <div class="product-tab-img-container">
+                    <img src="images/steelbrite.png" alt="Steelbrite">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Lustrador de Metales</span>
+                    <h4 class="product-tab-name">Steelbrite</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+              </div>
+
+              <!-- Elementos de control ocultos para mantener la compatibilidad con el render dinámico de JS -->
+              <div style="display: none;">
+                <div id="calc-container-gimnasio"></div>
+                <div id="catalog-grid-gimnasio"></div>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica Dinámica (catalog-panel) -->
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title" style="color: var(--color-gimnasio); font-family: var(--font-title); font-weight: 700; font-size: 1.4rem;">Información del Producto</h3>
+                <span class="catalog-subtitle" style="font-size: 0.85rem; color: var(--color-text-muted);">Especificaciones Técnicas</span>
+              </div>
+
+              <div class="gym-dynamic-display">
+                <!-- Columna de Spotlight (Imagen del Producto y Botón Agregar) -->
+                <div class="gym-spotlight-column">
+                  <div class="gym-spotlight-card" id="gym-spotlight-card">
+                    <div class="gym-spotlight-glow"></div>
+                    <img id="gym-spotlight-img" src="images/Somthin Else.png" onerror="this.onerror=null; this.src='images/swipe_concentrado.png';" alt="Somthin Else">
+                    <!-- Contenedor para SVGs cuando el producto no tiene imagen dedicada -->
+                    <div id="gym-spotlight-svg-container" style="display: none; z-index: 2;"></div>
+                  </div>
+                </div>
+
+                <!-- Columna de Características Técnicas -->
+                <div class="gym-features-column" id="gym-features-column">
+                  <!-- Se inyecta dinámicamente -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA 4: SANITARIOS Y VESTIDORES -->
+      <section class="area-column col-gastronomia" data-area="gastronomia" id="col-gastronomia" style="--col-index: 3;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-gastronomia)">
+          <span class="tab-number">04</span>
+          <span class="tab-title">Sanitarios</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">04</span>
+          <h2 class="column-vertical-title">Sanitarios y Vestidores</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-gastronomia">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-gastronomia)">Higiene y Aseo</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Sanitarios y Vestidores</h2>
+            </div>
+            <button class="close-section-btn" id="close-gastronomia">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Columna Izquierda: Selector de Productos (info-panel) -->
+            <div class="info-panel">
+              <div class="info-title-group">
+                <span class="info-area-badge" style="color: var(--color-gastronomia)">Aseo de Sanitarios</span>
+                <h3 class="info-title" style="font-size: 2.3rem; color: #fff; font-family: var(--font-title); font-weight: 800; margin-top: 0.5rem; margin-bottom: 0.5rem;">Sanitarios y Vestidores</h3>
+                <p class="info-slogan" style="border-left: 2px solid var(--color-gastronomia); padding-left: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-glass-text); text-align: justify; margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                  Limpieza profunda y desincrustación de tazas y mingitorios, higiene antimicrobial para usuarios y control total de sarro y olores.
+                </p>
+              </div>
+
+              <!-- Selector de Contenedores de Producto -->
+              <div class="gastronomia-products-selector" id="gastronomia-products-selector">
+                
+                <!-- Producto 1: Brite -->
+                 <div class="gastronomia-product-tab active" data-product-id="brite_sanitarios">
+                   <div class="product-tab-img-container">
+                     <img src="images/swipe_brite.png" alt="Brite">
+                   </div>
+                   <div class="product-tab-info">
+                     <span class="product-tab-badge">Desincrustante de Tazas</span>
+                     <h4 class="product-tab-name">Brite</h4>
+                   </div>
+                   <div class="product-tab-indicator"></div>
+                 </div>
+
+                 <!-- Producto 2: Brite Gel -->
+                 <div class="gastronomia-product-tab" data-product-id="brite_gel_sanitarios">
+                   <div class="product-tab-img-container">
+                     <img src="images/Brite Gel.png" alt="Brite Gel">
+                   </div>
+                   <div class="product-tab-info">
+                     <span class="product-tab-badge">Gel Desincrustante</span>
+                     <h4 class="product-tab-name">Brite Gel</h4>
+                   </div>
+                   <div class="product-tab-indicator"></div>
+                 </div>
+
+                 <!-- Producto 3: Swipol -->
+                 <div class="gastronomia-product-tab" data-product-id="swipol_sanitarios">
+                   <div class="product-tab-img-container">
+                     <img src="images/swipol.png" alt="Swipol">
+                   </div>
+                   <div class="product-tab-info">
+                     <span class="product-tab-badge">Desinfectante Germicida</span>
+                     <h4 class="product-tab-name">Swipol</h4>
+                   </div>
+                   <div class="product-tab-indicator"></div>
+                 </div>
+
+                 <!-- Producto 4: Blue Genie -->
+                 <div class="gastronomia-product-tab" data-product-id="blue_genie_sanitarios">
+                   <div class="product-tab-img-container">
+                     <img src="images/blue_genie.png" alt="Blue Genie">
+                   </div>
+                   <div class="product-tab-info">
+                     <span class="product-tab-badge">Pastilla Enzimática</span>
+                     <h4 class="product-tab-name">Blue Genie</h4>
+                   </div>
+                   <div class="product-tab-indicator"></div>
+                 </div>
+
+                 <!-- Producto 5: Hand Soap -->
+                 <div class="gastronomia-product-tab" data-product-id="hand_soap_sanitarios">
+                   <div class="product-tab-img-container">
+                     <img src="images/hand_soap.png" alt="Hand Soap">
+                   </div>
+                   <div class="product-tab-info">
+                     <span class="product-tab-badge">Jabón Germicida</span>
+                     <h4 class="product-tab-name">Hand Soap</h4>
+                   </div>
+                   <div class="product-tab-indicator"></div>
+                 </div>
+
+              </div>
+
+              <!-- Elementos de control ocultos para mantener la compatibilidad con el render dinámico de JS -->
+              <div style="display: none;">
+                <div id="calc-container-gastronomia"></div>
+                <div id="catalog-grid-gastronomia"></div>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica Dinámica (catalog-panel) -->
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title" style="color: var(--color-gastronomia); font-family: var(--font-title); font-weight: 700; font-size: 1.4rem;">Información del Producto</h3>
+                <span class="catalog-subtitle" style="font-size: 0.85rem; color: var(--color-text-muted);">Especificaciones Técnicas</span>
+              </div>
+
+              <div class="gastronomia-dynamic-display">
+                <!-- Columna de Spotlight (Imagen del Producto) -->
+                <div class="gastronomia-spotlight-column">
+                  <div class="gastronomia-spotlight-card" id="gastronomia-spotlight-card">
+                    <div class="gastronomia-spotlight-glow"></div>
+                    <img id="gastronomia-spotlight-img" src="images/swipe_concentrado.png" alt="SWIPE original">
+                    <!-- Contenedor para SVGs cuando el producto no tiene imagen dedicada -->
+                    <div id="gastronomia-spotlight-svg-container" style="display: none; z-index: 2;"></div>
+                  </div>
+                </div>
+
+                <!-- Columna de Características Técnicas -->
+                <div class="gastronomia-features-column" id="gastronomia-features-column">
+                  <!-- Se inyecta dinámicamente -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA 5: OFICINAS, CAJAS Y SALA DE ESPERA -->
+      <section class="area-column col-mantenimiento" data-area="mantenimiento" id="col-mantenimiento" style="--col-index: 4;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-mantenimiento)">
+          <span class="tab-number">05</span>
+          <span class="tab-title">Oficinas</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">05</span>
+          <h2 class="column-vertical-title">Oficinas, Cajas y Sala de Espera</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-mantenimiento">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-mantenimiento)">Área Administrativa</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Oficinas, Cajas y Sala de Espera</h2>
+            </div>
+            <button class="close-section-btn" id="close-mantenimiento">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Columna Izquierda: Selector de Productos (info-panel) -->
+            <div class="info-panel">
+              <div class="info-title-group">
+                <span class="info-area-badge" style="color: var(--color-mantenimiento)">Limpieza de Oficinas</span>
+                <h3 class="info-title" style="font-size: 2.3rem; color: #fff; font-family: var(--font-title); font-weight: 800; margin-top: 0.5rem; margin-bottom: 0.5rem;">Oficinas y Recepción</h3>
+                <p class="info-slogan" style="border-left: 2px solid var(--color-mantenimiento); padding-left: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-glass-text); text-align: justify; margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                  Higiene y limpieza de escritorios, cajas de cobro y salas de espera, eliminación de polvo en cristales y aromatización constante del ambiente.
+                </p>
+              </div>
+
+              <!-- Selector de Contenedores de Producto (Mantenimiento) -->
+              <div class="mantenimiento-products-selector" id="mantenimiento-products-selector">
+                
+                <!-- Producto 1: Magic -->
+                <div class="mantenimiento-product-tab active" data-product-id="magic_oficinas">
+                  <div class="product-tab-img-container">
+                    <img src="images/Magic.png" alt="Magic">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Aromatizante de Pisos</span>
+                    <h4 class="product-tab-name">Magic</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 2: Swipol -->
+                <div class="mantenimiento-product-tab" data-product-id="swipol_oficinas">
+                  <div class="product-tab-img-container">
+                    <img src="images/swipol.png" alt="Swipol">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Desinfectante de Superficies</span>
+                    <h4 class="product-tab-name">Swipol</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 3: Swipe -->
+                <div class="mantenimiento-product-tab" data-product-id="swipe_oficinas">
+                  <div class="product-tab-img-container">
+                    <img src="images/swipe_concentrado.png" alt="Swipe">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Limpiador Multiusos</span>
+                    <h4 class="product-tab-name">Swipe</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+                <!-- Producto 4: Sure Thing -->
+                <div class="mantenimiento-product-tab" data-product-id="sure_thing_oficinas">
+                  <div class="product-tab-img-container">
+                    <img src="images/sure_thing.png" alt="Sure Thing">
+                  </div>
+                  <div class="product-tab-info">
+                    <span class="product-tab-badge">Neutralizador de Olores</span>
+                    <h4 class="product-tab-name">Sure Thing</h4>
+                  </div>
+                  <div class="product-tab-indicator"></div>
+                </div>
+
+              </div>
+
+              <!-- Elementos de control ocultos para mantener la compatibilidad con el render dinámico de JS -->
+              <div style="display: none;">
+                <div id="calc-container-mantenimiento"></div>
+                <div id="catalog-grid-mantenimiento"></div>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Información Técnica Dinámica (catalog-panel) -->
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title" style="color: var(--color-mantenimiento); font-family: var(--font-title); font-weight: 700; font-size: 1.4rem;">Información del Producto</h3>
+                <span class="catalog-subtitle" style="font-size: 0.85rem; color: var(--color-text-muted);">Especificaciones Técnicas</span>
+              </div>
+
+              <div class="mantenimiento-dynamic-display">
+                <!-- Columna de Spotlight (Imagen del Producto) -->
+                <div class="mantenimiento-spotlight-column">
+                  <div class="mantenimiento-spotlight-card" id="mantenimiento-spotlight-card">
+                    <div class="mantenimiento-spotlight-glow"></div>
+                    <img id="mantenimiento-spotlight-img" src="images/Magic.png" onerror="this.onerror=null; this.src='images/swipe_concentrado.png';" alt="Magic">
+                    <!-- Contenedor para SVGs cuando el producto no tiene imagen dedicada -->
+                    <div id="mantenimiento-spotlight-svg-container" style="display: none; z-index: 2;"></div>
+                  </div>
+                </div>
+
+                <!-- Columna de Características Técnicas -->
+                <div class="mantenimiento-features-column" id="mantenimiento-features-column">
+                  <!-- Se inyecta dinámicamente -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA 6: AHORRO & ECOLOGÍA -->
+      <section class="area-column col-ahorro" data-area="ahorro" id="col-ahorro" style="--col-index: 5;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-ahorro)">
+          <span class="tab-number">06</span>
+          <span class="tab-title">Ahorro</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">06</span>
+          <h2 class="column-vertical-title">Ahorro & Ecología</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-ahorro">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-ahorro)">Área Financiera / Sustentable</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Ahorro & Ecología</h2>
+            </div>
+            <button class="close-section-btn" id="close-ahorro">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="info-panel">
+              <div class="info-title-group">
+                <p class="info-slogan">Sustentabilidad financiera y rentabilidad operativa para agencias Roccar mediante diluciones de alta concentración y control de insumos.</p>
+              </div>
+              <div id="calc-container-ahorro"></div>
+            </div>
+
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title">Sistemas e Ingeniería de Ahorro</h3>
+              </div>
+              <div class="catalog-grid" id="catalog-grid-ahorro">
+                <!-- Se inyecta dinámicamente -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMNA 7: DEMOS & PRUEBAS EN SITIO -->
+      <section class="area-column col-demo" data-area="demo" id="col-demo" style="--col-index: 6;">
+        <div class="column-overlay"></div>
+        <div class="column-pattern"></div>
+        
+        <!-- Estado Pestaña (Tab Header) -->
+        <div class="tab-header" style="border-top: 3px solid var(--color-demo)">
+          <span class="tab-number">07</span>
+          <span class="tab-title">Demo</span>
+        </div>
+
+        <!-- Estado Colapsado -->
+        <div class="collapsed-content">
+          <span class="column-number">07</span>
+          <h2 class="column-vertical-title">Demos & Pruebas</h2>
+          <div class="column-explore-hint">
+            <span>Explorar</span>
+            <svg class="explore-icon-arrow" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M19 12l-7 7-7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Estado Expandido (Dashboard) -->
+        <div class="expanded-content" id="expanded-demo">
+          <div class="dashboard-header">
+            <div>
+              <span class="info-area-badge" style="color: var(--color-demo)">Área de Garantía</span>
+              <h2 class="info-title" style="font-family: var(--font-title);">Demos & Pruebas en Sitio</h2>
+            </div>
+            <button class="close-section-btn" id="close-demo">
+              <svg class="close-icon-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              Regresar al Menú
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="info-panel">
+              <div class="info-title-group">
+                <p class="info-slogan">Comprueba en sitio la eficacia, rendimiento y apego a normas de nuestras soluciones de limpieza y estética automotriz.</p>
+              </div>
+              <div id="calc-container-demo"></div>
+            </div>
+
+            <div class="catalog-panel">
+              <div class="catalog-title-bar">
+                <h3 class="catalog-title">Línea de Demostraciones</h3>
+                <span class="catalog-subtitle">Pruebas en Vivo Sin Compromiso</span>
+              </div>
+              <div class="catalog-grid" id="catalog-grid-demo">
+                <!-- Se inyecta dinámicamente -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+
+    <!-- CAJÓN INFORMATIVO DE DETALLES DE PRODUCTO (DRAWER) -->
+    <div class="drawer-overlay" id="drawer-overlay">
+      <div class="product-drawer">
+        <div class="drawer-header">
+          <div id="drawer-header-left">
+            <!-- Título y categoría se inyectan en JS -->
+          </div>
+          <button class="drawer-close" id="drawer-close">×</button>
+        </div>
+        <div id="drawer-content-body">
+          <!-- El contenido técnico se inyecta en JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Audio de Fondo Minimalista -->
+    <audio id="bg-audio" loop src="./images/audio/pista-fondo.mp3"></audio>
+    <button id="audio-toggle-btn" class="audio-toggle-btn" aria-label="Reproducir Audio de Fondo">
+      <span class="audio-toggle-icon">🔊</span>
+      <span class="audio-toggle-text">Reproducir Audio</span>
+    </button>
+
+    <!-- Footer Minimalista -->
+    <footer class="main-footer">
+      <div class="footer-content">
+        <span>Todos los derechos reservados - Presentación Desarrollada por Orientasis S. de R.L. de C.V.</span>
+        <img src="images/logo orientasis.png" alt="Logo Orientasis" class="footer-logo">
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/calculators.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
